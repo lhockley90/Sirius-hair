@@ -1,6 +1,19 @@
 {
   "cleanUrls": true,
   "trailingSlash": true,
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "sirius-hair.vercel.app"
+        }
+      ],
+      "destination": "https://siriushair.aiengineered.co.uk/:path*",
+      "permanent": true
+    }
+  ],
   "headers": [
     {
       "source": "/(.*)",

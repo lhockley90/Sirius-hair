@@ -2,6 +2,7 @@
   "_readme": "Single source of truth for the Sirius Hair website. Edit, then run: node tools/build.mjs",
 
   "siteUrl": "https://siriushair.aiengineered.co.uk",
+  "redirectFrom": "sirius-hair.vercel.app",
   "indexNowKey": "b25344b6d6e66932db18ddab94f6be8c",
   "preview": true,
 
