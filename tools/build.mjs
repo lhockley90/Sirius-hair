@@ -651,6 +651,9 @@ write("llms.txt", `# Sirius Hair, Northampton
 Northampton (NN3), including ${S.areas.join(", ")}.
 `);
 
+// IndexNow (Bing, which powers ChatGPT search and Copilot): key file proves we own the site
+if (C.indexNowKey) write(`${C.indexNowKey}.txt`, C.indexNowKey);
+
 write("site.webmanifest", JSON.stringify({
   name: "Sirius Hair", short_name: "Sirius Hair", start_url: "/", display: "standalone",
   background_color: "#f6f5f8", theme_color: "#1a1720",
@@ -660,6 +663,7 @@ write("site.webmanifest", JSON.stringify({
 write("vercel.json", JSON.stringify({
   cleanUrls: true,
   trailingSlash: true,
+  ...(C.redirectFrom ? { redirects: [{ source: "/:path*", has: [{ type: "host", value: C.redirectFrom }], destination: `${SITE}/:path*`, permanent: true }] } : {}),
   headers: [
     { source: "/(.*)", headers: [
       ...(C.preview ? [{ key: "X-Robots-Tag", value: "noindex, nofollow" }] : []),
