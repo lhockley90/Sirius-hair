@@ -354,7 +354,7 @@ ${header()}
     <div class="wrap">
       <div class="section-head">
         <h2>Recent work</h2>
-        <p class="lede">Every photo is one of Gemma's clients, straight from <a class="link" href="${S.instagram}" target="_blank" rel="noopener" data-track="instagram">@${S.instagramHandle}</a>. Open a look to ask for something similar.</p>
+        <p class="lede">Real clients, all done by Gemma. Tap a look you love and it's added to your booking, so she knows exactly what you're after.</p>
       </div>
       <div class="filters" role="group" aria-label="Filter by shade">
         ${FAMILIES.map(([k, l], i) => `<button class="chip-btn" type="button" data-fam="${k}" aria-pressed="${i === 0}">${l} <small>${counts[k]}</small></button>`).join("\n        ")}
